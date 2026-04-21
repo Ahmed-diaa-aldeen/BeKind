@@ -1,0 +1,33 @@
+<div class="confirm-container">
+
+  <h1>Confirm Image</h1>
+  <p>Please review the image before translation</p>
+
+  <div class="image-box">
+    <img *ngIf="image" [src]="image">
+  </div>
+
+  <p>Are you sure you want to translate this image?</p>
+
+  <!-- Translate Button -->
+  <button 
+    class="main-btn" 
+    [class.loading]="isLoading"
+    (click)="goToResult()">
+    {{ isLoading ? 'Translating...' : 'Translate' }}
+  </button>
+
+  <!-- Change Image -->
+  <button class="secondary-btn" (click)="fileInput.click()">
+    Change Image
+  </button>
+
+  <!-- Hidden Input -->
+  <input
+    type="file"
+    #fileInput
+    accept="image/*"
+    (change)="onFileSelected($event)"
+    hidden>
+
+</div>

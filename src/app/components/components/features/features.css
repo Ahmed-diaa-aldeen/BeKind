@@ -1,0 +1,81 @@
+.translator-container {
+  min-height: 100vh;
+  background: white;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+
+  padding: 20px;
+}
+
+.top-image {
+  width: 400px;
+}
+
+.upload-box {
+  width: 400px;
+  background:rgb(255, 255, 255);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+  -webkit-border-radius: 20px;
+  -moz-border-radius: 20px;
+  -ms-border-radius: 20px;
+  -o-border-radius: 20px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color:#A96E7A;
+  padding: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.option:hover {
+  background: #ddd;
+  border-radius: 10px;
+}
+
+.icon {
+  font-size: 10px;
+}
+
+.divider {
+  height: 1px;
+  background: #ccc;
+  margin: 5px 0;
+}
+
+.preview-img {
+  width: 200px;
+  border-radius: 10px;
+}
+
+.preview-text {
+  color: #777;
+  font-size: 14px;
+}
+
+.translate-btn {
+  background: #b57380;
+  color: white;
+  border: none;
+
+  padding: 12px 60px;
+  border-radius: 10px;
+
+  font-size: 16px;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.translate-btn:hover {
+  background: #9e5f6c;
+}

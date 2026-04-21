@@ -1,0 +1,48 @@
+<div class="profile-container">
+
+  <h2>My Profile</h2>
+
+  <!-- صورة -->
+ <div class="image-section">
+
+  <img 
+    [src]="preview || user.image || ''" 
+    class="profile-img"
+  />
+
+  <!-- زرار مخصص بدل input -->
+  <button type="button" class="upload-btn" (click)="fileInput.click()">
+    Choose Image
+  </button>
+
+  <!-- input مخفي -->
+  <input 
+    type="file" 
+    accept="image/*"
+    #fileInput
+    (change)="onImageChange($event)"
+    hidden
+  />
+
+</div>
+
+  <!-- بيانات -->
+  <div class="form">
+
+    <label>Name</label>
+    <input [(ngModel)]="user.name" />
+
+    <label>Email</label>
+    <input [(ngModel)]="user.email" />
+
+    <label>Role</label>
+    <input [value]="user.role" disabled />
+
+    <label>Password</label>
+    <input type="password" [(ngModel)]="user.password" />
+
+  </div>
+
+  <button (click)="save()">Save Changes</button>
+
+</div>

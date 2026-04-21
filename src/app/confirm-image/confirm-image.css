@@ -1,0 +1,89 @@
+.confirm-container {
+  text-align: center;
+  padding: 40px;
+}
+
+/* الصورة */
+.image-box {
+  margin: 20px auto;
+  width: 300px;
+  height: 300px;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden; /* مهم */
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* زرار Translate */
+.main-btn {
+  background: #b57380;
+  color: white;
+  border: none;
+  padding: 12px 40px;
+  margin: 10px;
+  border-radius: 10px;
+
+  cursor: pointer;
+  position: relative;
+  transition: 0.3s;
+}
+
+/* hover */
+.main-btn:hover {
+  background: #9e5f6c;
+}
+
+/* Loading Animation */
+.main-btn.loading {
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+/* Spinner */
+.main-btn.loading::after {
+  content: '';
+  width: 18px;
+  height: 18px;
+
+  border: 3px solid white;
+  border-top: 3px solid transparent;
+  border-radius: 50%;
+
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: translateY(-50%) rotate(360deg);
+  }
+}
+
+/* زرار Change */
+.secondary-btn {
+  background: transparent;
+  border: 1px solid #333;
+  padding: 12px 40px;
+  border-radius: 10px;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.secondary-btn:hover {
+  background: #f2f2f2;
+}

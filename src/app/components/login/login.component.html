@@ -1,0 +1,53 @@
+<!-- HTML TOP LEFT USER ICON -->
+<div class="top-left-user">
+  <div class="user-icon">
+    <img src="assets/user.svg" alt="User" />
+  </div>
+  <p class="user-label">User</p>
+</div>
+
+<h1 class="main-header">Hi Welcome to BE KIND</h1>
+
+<div class="page">
+  <div class="left">
+    <img src="/assets/login.png" class="bekind-img" alt="Be Kind" />
+  </div>
+
+  <div class="right">
+
+    <!-- LOGO -->
+    <div class="login-logo">
+      <img src="assets/logo.png" alt="Be Kind Logo">
+    </div>
+
+    <h1 class="title">Login</h1>
+
+    <div class="input-group">
+      <div class="icon">
+        <img src="assets/ful name.svg" alt="">
+      </div>
+      <input type="text" placeholder="Your Name" />
+    </div>
+
+    <div class="input-group">
+      <div class="icon">
+        <img src="assets/pass.svg" alt="">
+      </div>
+      <input type="password" placeholder="Password" />
+    </div>
+
+    <div class="forget">
+      <a routerLink="/forget-password" class="forget-link">
+        Forget Password?
+      </a>
+    </div>
+
+    <button class="login-btn">Log in</button>
+
+    <p class="signup">
+      Don’t Have an account?
+      <a [routerLink]="['/signup']" class="sign-up">Sign up</a>
+    </p>
+
+  </div>
+</div>

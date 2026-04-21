@@ -1,0 +1,23 @@
+<div class="result-container">
+
+  <h1>Translation Result</h1>
+
+  <!-- الصورة -->
+  <div class="image-box">
+    <img *ngIf="image" [src]="image">
+  </div>
+
+  <!-- النص -->
+  <div class="result-box">
+    {{ resultText || ' ' }}
+  </div>
+
+  <!-- زرار الصوت -->
+  <button class="main-btn">Play Voice</button>
+
+  <!-- إعادة المحاولة -->
+  <button class="secondary-btn" (click)="goToFeatures()">
+  Back Features
+</button>
+
+</div>

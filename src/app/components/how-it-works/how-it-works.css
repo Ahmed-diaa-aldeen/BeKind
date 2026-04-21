@@ -1,0 +1,62 @@
+/* نخلي الصفحة أبيض */
+.how-wrapper {
+  background: #ffffff;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;   /* توسيط رأسي */
+  align-items: center;       /* توسيط أفقي */
+
+  padding: 40px 20px;
+}
+
+/* العنوان */
+.title {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 60px;
+  color: #000;
+  text-align: center;
+}
+
+/* container الكروت */
+.cards {
+  display: flex;
+  gap: 25px;
+  justify-content: center;   /* توسيط أفقي */
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* شكل الكارت زي الصورة */
+.card {
+  background: #e9e9e9;
+  border-radius: 12px;
+  padding: 40px 20px;
+  text-align: center;
+  width: 300px;
+
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 140px;
+  margin-bottom: 25px;
+}
+
+.card h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 16px;
+  color: #444;
+}

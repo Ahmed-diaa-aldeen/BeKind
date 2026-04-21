@@ -1,0 +1,43 @@
+<div class="translator-container">
+
+  <!-- Top Illustration -->
+  <img src="assets/42632216493fb1aa3e2f38568714059fffa08835.png"
+       class="top-image"
+       alt="help">
+
+  <!-- Upload Box -->
+  <div class="upload-box">
+
+    <!-- Take Photo -->
+    <div class="option" (click)="openCamera()">
+      <span class="icon"><img src="/assets/Vector.jpg" alt=""></span>
+      <p>Take Photo</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Upload Photo -->
+    <div class="option" (click)="fileInput.click()">
+      <span class="icon"><img src="assets/Group.jpg" alt=""></span>
+      <p>Upload Photo</p>
+    </div>
+
+    <!-- Hidden Input -->
+    <input
+      type="file"
+      #fileInput
+      accept="image/*"
+      (change)="onFileSelected($event)"
+      hidden>
+
+  </div>
+
+  <!-- Preview -->
+  <img *ngIf="imageSrc" [src]="imageSrc" class="preview-img">
+
+  <p class="preview-text">Upload image will appear here</p>
+
+  <!-- Button -->
+  <button class="translate-btn">Translate</button>
+
+</div>

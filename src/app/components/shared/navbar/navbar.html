@@ -1,0 +1,35 @@
+<nav class="navbar">
+
+  <!-- LEFT: USER + LOGO -->
+  <div class="left-section">
+
+    <!-- USER -->
+    <div class="user-menu" (click)="toggleMenu()">
+      <img [src]="user.image || ''" class="avatar" />
+
+      <div class="dropdown" *ngIf="isOpen">
+        <p class="user-name">{{ user.name }}</p>
+        <p class="user-role">{{ user.role }}</p>
+
+        <hr />
+
+        <button (click)="goToProfile()">Profile</button>
+        <button (click)="logout()">Logout</button>
+      </div>
+    </div>
+
+    <!-- LOGO -->
+    <div class="logo">Sign Language</div>
+
+  </div>
+
+  <!-- RIGHT: LINKS -->
+  <ul class="nav-links">
+    <li><a routerLink="/home" routerLinkActive="active-link">Home</a></li>
+    <li><a routerLink="/how-it-works" routerLinkActive="active-link">How it works</a></li>
+    <li><a routerLink="/features" routerLinkActive="active-link">Features</a></li>
+    <li><a routerLink="/about" routerLinkActive="active-link">About</a></li>
+    <li><a routerLink="/contact" routerLinkActive="active-link">Contact</a></li>
+  </ul>
+
+</nav>
